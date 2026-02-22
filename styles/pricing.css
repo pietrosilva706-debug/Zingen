@@ -84,6 +84,13 @@
         }
     }
 
+    .btn[aria-label] {
+        &::before {
+            content: "";
+            background-color: var(--surface-color);
+        }
+    }
+
     @media (min-width: 80em) {
         --fs-price: 2.5rem;
 
@@ -91,12 +98,12 @@
             max-width: 50rem;
             margin-inline: auto;
         }
-        
+
         & .premium .card {
             padding-bottom: 6rem;
         }
 
-        .btn-md  {
+        .btn-md {
             padding: .75rem 1.5rem;
             font-size: var(--fs-base);
         }
